@@ -27,10 +27,8 @@
 - title: "쿠버네티스 기반 이기종 클러스터 환경에서 레플리카 간의 트래픽 최적화 기법 (HEART)"
   date: "2026-09-14"
   application_number: "10-2026-0174837"
-  application_label: "Main application"
   earlier_application_number: "10-2025-0130481"
   earlier_application_date: "2025-09-12"
-  earlier_application_label: "Original application"
   applicant: "고려대학교 산학협력단"
   inventors: ["박호근","유헌창"]
 

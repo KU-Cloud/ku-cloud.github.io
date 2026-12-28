@@ -1,3 +1,8 @@
+- title: "이중 지역성 기반 서버리스 추론 워크플로 배치 최적화 스케줄러"
+  date: "2026-12-10"
+  registration_number: "C-2026-068234"
+  author: "고려대학교 산학협력단"
+
 - title: "이기종 GPU 환경에서의 종단 간 지연시간 예측 기반 대규모 언어 모델 추론 요청 라우팅 프로그램"
   date: "2026-12-03"
   registration_number: "C-2026-065674"
@@ -5,6 +10,16 @@
   copyright_holder: "고려대학교 산학협력단"
   creation_date: "2026-05-17"
   publication_date: "2026-08-27"
+
+- title: "서비스 메시 환경에서 그룹 단위 트래픽 최적화 모듈"
+  date: "2026-09-29"
+  registration_number: "C-2026-048537"
+  author: "고려대학교 산학협력단"
+
+- title: "컨테이너 재시작 방지를 위한 스왑 기반 수직 메모리 오토스케일링 시스템"
+  date: "2026-03-17"
+  registration_number: "C-2026-013754"
+  author: "고려대학교 산학협력단"
 
 - title: "이기종 환경을 고려한 레플리카 간 트래픽 할당 최적화 모듈"
   date: "2025-12-04"
