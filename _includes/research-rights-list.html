@@ -30,7 +30,7 @@
                     {% endif %}
                     {% if entry.earlier_application_number %}
                     <div class="publication-preview-venue publication-rights-earlier">
-                        <strong>Earlier filing No.</strong> {{ entry.earlier_application_number | escape }}
+                        <strong>Earlier application No.</strong> {{ entry.earlier_application_number | escape }}
                         {% if entry.earlier_application_date %}· <time datetime="{{ entry.earlier_application_date }}">{{ entry.earlier_application_date }}</time>{% endif %}
                     </div>
                     {% endif %}
