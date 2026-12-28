@@ -1,0 +1,51 @@
+{% if include.entries %}
+{% assign entries = include.entries | sort: "date" | reverse %}
+{% assign current_year = nil %}
+{% for entry in entries %}
+    {% assign year = entry.date | date: "%Y" %}
+    {% if year != current_year %}
+        {% unless forloop.first %}</ul>{% endunless %}
+        <h2 class="publication-year"><span>{{ year }}</span></h2>
+        <ul class="publication-list list-unstyled">
+        {% assign current_year = year %}
+    {% endif %}
+    <li class="publication-preview-item">
+        <div class="publication-preview">
+            <div class="publication-preview-heading">
+                {% if include.kind == "patent" %}
+                <span class="publication-preview-type">{% if entry.registration_number %}Registered{% else %}Filed{% endif %}</span>
+                {% endif %}
+                <h3 class="publication-preview-title">{{ entry.title | escape }}</h3>
+            </div>
+            {% if include.kind == "patent" %}
+                {% if entry.inventors %}
+                <div class="publication-preview-authors">{{ entry.inventors | join: ", " | escape }}</div>
+                {% endif %}
+                {% if entry.application_number %}
+                {% assign filed_on = entry.application_date | default: entry.date %}
+                <div class="publication-preview-venue">
+                    {{ entry.application_label | default: "Application" | escape }} No. {{ entry.application_number | escape }} · <time datetime="{{ filed_on }}">{{ filed_on }}</time>
+                </div>
+                {% endif %}
+                {% if entry.earlier_application_number %}
+                <div class="publication-preview-venue">
+                    {{ entry.earlier_application_label | default: "Earlier application" | escape }} No. {{ entry.earlier_application_number | escape }}
+                    {% if entry.earlier_application_date %}· <time datetime="{{ entry.earlier_application_date }}">{{ entry.earlier_application_date }}</time>{% endif %}
+                </div>
+                {% endif %}
+            {% else %}
+                {% if entry.creation_date %}
+                <div class="publication-preview-venue">Created: <time datetime="{{ entry.creation_date }}">{{ entry.creation_date }}</time></div>
+                {% endif %}
+                {% if entry.publication_date %}
+                <div class="publication-preview-venue">Published: <time datetime="{{ entry.publication_date }}">{{ entry.publication_date }}</time></div>
+                {% endif %}
+            {% endif %}
+            {% if entry.registration_number %}
+            <div class="publication-preview-venue">Registration No. {{ entry.registration_number | escape }} · <time datetime="{{ entry.date }}">{{ entry.date }}</time></div>
+            {% endif %}
+        </div>
+    </li>
+    {% if forloop.last %}</ul>{% endif %}
+{% endfor %}
+{% endif %}
