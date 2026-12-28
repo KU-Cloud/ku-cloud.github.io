@@ -11,7 +11,7 @@
     <ul class="publication-list list-unstyled">
     {% for entry in entries %}
         <li class="publication-preview-item">
-            <div class="publication-preview{% unless entry.registration_number %} publication-preview-filed{% endunless %}">
+            <div class="publication-preview{% unless entry.registration_number %}{% if entry.application_number %} publication-preview-filed{% elsif entry.earlier_application_number %} publication-preview-priority{% endif %}{% endunless %}">
                 <h3 class="publication-preview-title">{{ entry.title | escape }}</h3>
                 {% if include.kind == "patent" and entry.inventors %}
                 <div class="publication-preview-authors">{{ entry.inventors | join: ", " | escape }}</div>
@@ -29,9 +29,13 @@
                     </div>
                     {% endif %}
                     {% if entry.earlier_application_number %}
-                    <div class="publication-preview-venue publication-rights-earlier">
-                        <strong>Earlier application No.</strong> {{ entry.earlier_application_number | escape }}
-                        {% if entry.earlier_application_date %}· <time datetime="{{ entry.earlier_application_date }}">{{ entry.earlier_application_date }}</time>{% endif %}
+                    {% assign priority_filed_on = entry.earlier_application_date %}
+                    {% unless entry.application_number %}
+                        {% assign priority_filed_on = priority_filed_on | default: entry.date %}
+                    {% endunless %}
+                    <div class="publication-preview-venue publication-rights-priority">
+                        <strong>Priority Application No.</strong> {{ entry.earlier_application_number | escape }}
+                        {% if priority_filed_on %}· <time datetime="{{ priority_filed_on }}">{{ priority_filed_on }}</time>{% endif %}
                     </div>
                     {% endif %}
                 {% endif %}

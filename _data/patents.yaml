@@ -14,13 +14,13 @@
 
 - title: "이기종 GPU 기반 대규모 언어 모델 추론을 위한 상태 인식형 종단간 지연시간 예측 및 요청 라우팅 방법"
   date: "2026-10-06"
-  application_number: "10-2026-0190879"
+  earlier_application_number: "10-2026-0190879"
   applicant: "고려대학교 산학협력단"
   inventors: ["정민재","유헌창"]
 
 - title: "서비스 메시 환경에서 그룹 단위 트래픽 최적화 기법"
   date: "2026-09-28"
-  application_number: "10-2026-0184218"
+  earlier_application_number: "10-2026-0184218"
   applicant: "고려대학교 산학협력단"
   inventors: ["박호근","유헌창"]
 

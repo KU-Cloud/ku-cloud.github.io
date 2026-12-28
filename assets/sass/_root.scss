@@ -162,6 +162,10 @@ h6 {
   border-left-color: #355c43;
 }
 
+.publication-preview-priority {
+  border-left-color: #60656a;
+}
+
 .publication-preview::after {
   content: "";
   position: absolute;
@@ -245,7 +249,7 @@ h6 {
   color: #355c43;
 }
 
-.publication-rights-earlier {
+.publication-rights-priority {
   color: #60656a;
 }
 
