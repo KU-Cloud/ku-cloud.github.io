@@ -157,8 +157,13 @@ h6 {
   box-shadow: 0 6px 18px rgba(34, 34, 34, 0.06);
 }
 
-.publication-preview-conference {
+.publication-preview-conference,
+.publication-preview-filed {
   border-left-color: #355c43;
+}
+
+.publication-preview-priority {
+  border-left-color: #60656a;
 }
 
 .publication-preview::after {
@@ -234,6 +239,30 @@ h6 {
 
 .publication-preview-venue {
   margin-top: 0.25rem;
+}
+
+.publication-rights-registration {
+  color: #7f172b;
+}
+
+.publication-rights-application {
+  color: #355c43;
+}
+
+.publication-rights-priority {
+  color: #60656a;
+}
+
+#pubs-sw-copyright {
+  $sw-registration-ink: #26262b;
+
+  .publication-preview {
+    border-left-color: $sw-registration-ink;
+  }
+
+  .publication-rights-registration {
+    color: $sw-registration-ink;
+  }
 }
 
 .publication-preview-highlight {
