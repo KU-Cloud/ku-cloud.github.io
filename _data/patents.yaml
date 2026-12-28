@@ -72,6 +72,26 @@
   applicant: "고려대학교 산학협력단"
   inventors: ["강민우","유헌창"]
 
+- title: "쿠버네티스 환경에서의 수평적 포드 자동 확장을 위한 응답 지연 및 자원의 공동 최적화 방법"
+  date: "2025-09-24"
+  application_number: "10-2025-0138442"
+  earlier_application_number: "10-2024-0128875"
+  earlier_application_date: "2024-09-24"
+  publication_number: "10-2026-0043603"
+  publication_date: "2026-03-31"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["김동균","유헌창"]
+
+- title: "대역폭 효율을 위한 자동 엣지 코드캐스트 장치 및 방법"
+  date: "2025-09-24"
+  application_number: "10-2025-0137804"
+  earlier_application_number: "10-2024-0128870"
+  earlier_application_date: "2024-09-24"
+  publication_number: "10-2026-0043597"
+  publication_date: "2026-03-31"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["임규정","유헌창"]
+
 - title: "멀티 레플리카 마이크로서비스 배포를 위한 트래픽 할당 최적화 장치 및 방법"
   date: "2025-09-19"
   application_number: "10-2025-0135229"
@@ -97,6 +117,16 @@
   publication_date: "2025-06-10"
   applicant: "고려대학교 산학협력단"
   inventors: ["김형준","유헌창"]
+
+- title: "오픈 API 기반 어플리케이션의 서비스 품질 보장을 위한 API 게이트웨이 및 이의 동작 방법"
+  date: "2023-11-14"
+  application_number: "10-2023-0157138"
+  earlier_application_number: "10-2022-0151602"
+  earlier_application_date: "2022-11-14"
+  publication_number: "10-2024-0070445"
+  publication_date: "2024-05-21"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["송충건","유헌창"]
 
 - title: "가상화 환경에서 가상머신의 I/O 성능을 높이기 위한 스케줄링 방법"
   date: "2022-09-13"
