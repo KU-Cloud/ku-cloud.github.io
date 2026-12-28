@@ -140,6 +140,8 @@
   date: "2021-09-01"
   application_number: "10-2019-0174258"
   application_date: "2019-12-24"
+  earlier_application_number: "10-2019-0093519"
+  earlier_application_date: "2019-07-31"
   registration_number: "10-2299040"
   applicant: "고려대학교 산학협력단"
   inventors: ["이재학","유헌창","황승현","권민수"]
@@ -148,6 +150,8 @@
   date: "2020-06-09"
   application_number: "10-2018-0135852"
   application_date: "2018-11-07"
+  earlier_application_number: "10-2017-0147151"
+  earlier_application_date: "2017-11-07"
   registration_number: "10-2122831"
   applicant: "고려대학교 산학협력단"
   inventors: ["송충건","박봉우","유헌창"]
