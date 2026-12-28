@@ -253,6 +253,18 @@ h6 {
   color: #60656a;
 }
 
+#pubs-sw-copyright {
+  $sw-registration-ink: #26262b;
+
+  .publication-preview {
+    border-left-color: $sw-registration-ink;
+  }
+
+  .publication-rights-registration {
+    color: $sw-registration-ink;
+  }
+}
+
 .publication-preview-highlight {
   margin-top: 0.25rem;
   font-size: 0.95rem;
