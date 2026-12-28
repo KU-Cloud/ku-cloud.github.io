@@ -13,15 +13,15 @@
         <li class="publication-preview-item">
             <div class="publication-preview{% unless entry.registration_number %} publication-preview-filed{% endunless %}">
                 <h3 class="publication-preview-title">{{ entry.title | escape }}</h3>
+                {% if include.kind == "patent" and entry.inventors %}
+                <div class="publication-preview-authors">{{ entry.inventors | join: ", " | escape }}</div>
+                {% endif %}
                 {% if entry.registration_number %}
                 <div class="publication-preview-venue publication-rights-registration">
                     <strong>Registration No.</strong> {{ entry.registration_number | escape }} · <time datetime="{{ entry.date }}">{{ entry.date }}</time>
                 </div>
                 {% endif %}
                 {% if include.kind == "patent" %}
-                    {% if entry.inventors %}
-                    <div class="publication-preview-authors">{{ entry.inventors | join: ", " | escape }}</div>
-                    {% endif %}
                     {% if entry.application_number %}
                     {% assign filed_on = entry.application_date | default: entry.date %}
                     <div class="publication-preview-venue publication-rights-application">
@@ -32,11 +32,6 @@
                     <div class="publication-preview-venue publication-rights-earlier">
                         <strong>Earlier application No.</strong> {{ entry.earlier_application_number | escape }}
                         {% if entry.earlier_application_date %}· <time datetime="{{ entry.earlier_application_date }}">{{ entry.earlier_application_date }}</time>{% endif %}
-                    </div>
-                    {% endif %}
-                    {% if entry.publication_number %}
-                    <div class="publication-preview-venue">
-                        <strong>Publication No.</strong> {{ entry.publication_number | escape }} · <time datetime="{{ entry.publication_date }}">{{ entry.publication_date }}</time>
                     </div>
                     {% endif %}
                 {% endif %}
