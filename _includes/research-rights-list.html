@@ -34,6 +34,11 @@
                         {% if entry.earlier_application_date %}· <time datetime="{{ entry.earlier_application_date }}">{{ entry.earlier_application_date }}</time>{% endif %}
                     </div>
                     {% endif %}
+                    {% if entry.publication_number %}
+                    <div class="publication-preview-venue">
+                        <strong>Publication No.</strong> {{ entry.publication_number | escape }} · <time datetime="{{ entry.publication_date }}">{{ entry.publication_date }}</time>
+                    </div>
+                    {% endif %}
                 {% endif %}
             </div>
         </li>
