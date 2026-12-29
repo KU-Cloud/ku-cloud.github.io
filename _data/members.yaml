@@ -46,23 +46,12 @@ phd:
       - "Korea Telecom (KT)"
 
 master:
-  - name: Sejin Kim
-    mail: sejjj120@korea.ac.kr
-    course: MS course
-    partTime: true
-    work:
-      - "AWS Korea"
   - name: Moonsang Yhu
     mail: anstkd07@gmail.com
     course: MS course
     partTime: true
     work:
       - "Kakao Enterprise"
-  - name: Min Chang Kim
-    mail: naxcco@gmail.com
-    course: MS course
-    research:
-      - "Serverless Computing Scheduling"
   - name: Minjae Jung
     mail: mjjung9999@gmail.com
     course: MS course
@@ -181,6 +170,19 @@ alumniPhd:
       - "Korea University BK21 FOUR R&E Center for Computer Science and Engineering"
 
 alumniMaster:
+  - name: Min Chang Kim
+    mail: naxcco@gmail.com
+    # course: MS course
+    # research:
+    #   - "Serverless Computing Scheduling"
+    work:
+      - "Researcher"
+  - name: Sejin Kim
+    # mail: sejjj120@korea.ac.kr
+    # course: MS course
+    # partTime: true
+    work:
+      - "AWS Korea"
   - name: Sangchul Shin
     work:
       - "Oversea employment in US (State of New Jersey)"
