@@ -1,0 +1,47 @@
+{% if include.entries %}
+{% assign years = include.entries | sort: "date" | reverse | group_by_exp: "entry", "entry.date | date: '%Y'" %}
+{% for year in years %}
+    {% assign entries = year.items %}
+    {% if include.kind == "patent" %}
+        {% assign registrations = entries | where_exp: "entry", "entry.registration_number != nil" %}
+        {% assign applications = entries | where_exp: "entry", "entry.registration_number == nil" %}
+        {% assign entries = registrations | concat: applications %}
+    {% endif %}
+    <h2 class="publication-year"><span>{{ year.name }}</span></h2>
+    <ul class="publication-list list-unstyled">
+    {% for entry in entries %}
+        <li class="publication-preview-item">
+            <div class="publication-preview{% unless entry.registration_number %}{% if entry.application_number %} publication-preview-filed{% elsif entry.earlier_application_number %} publication-preview-priority{% endif %}{% endunless %}">
+                <h3 class="publication-preview-title">{{ entry.title | escape }}</h3>
+                {% if include.kind == "patent" and entry.inventors %}
+                <div class="publication-preview-authors">{{ entry.inventors | join: ", " | escape }}</div>
+                {% endif %}
+                {% if entry.registration_number %}
+                <div class="publication-preview-venue publication-rights-registration">
+                    <strong>Registration No.</strong> {{ entry.registration_number | escape }} · <time datetime="{{ entry.date }}">{{ entry.date }}</time>
+                </div>
+                {% endif %}
+                {% if include.kind == "patent" %}
+                    {% if entry.application_number %}
+                    {% assign filed_on = entry.application_date | default: entry.date %}
+                    <div class="publication-preview-venue publication-rights-application">
+                        <strong>Application No.</strong> {{ entry.application_number | escape }} · <time datetime="{{ filed_on }}">{{ filed_on }}</time>
+                    </div>
+                    {% endif %}
+                    {% if entry.earlier_application_number %}
+                    {% assign priority_filed_on = entry.earlier_application_date %}
+                    {% unless entry.application_number %}
+                        {% assign priority_filed_on = priority_filed_on | default: entry.date %}
+                    {% endunless %}
+                    <div class="publication-preview-venue publication-rights-priority">
+                        <strong>Priority Application No.</strong> {{ entry.earlier_application_number | escape }}
+                        {% if priority_filed_on %}· <time datetime="{{ priority_filed_on }}">{{ priority_filed_on }}</time>{% endif %}
+                    </div>
+                    {% endif %}
+                {% endif %}
+            </div>
+        </li>
+    {% endfor %}
+    </ul>
+{% endfor %}
+{% endif %}

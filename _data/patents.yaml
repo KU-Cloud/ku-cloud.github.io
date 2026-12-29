@@ -1,0 +1,157 @@
+- title: "고속 컨테이너 배포를 위한 레지스트리 배치 방법"
+  date: "2026-11-12"
+  application_number: "10-2024-0067855"
+  application_date: "2024-05-24"
+  registration_number: "10-3050065"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["송충건","유헌창"]
+
+- title: "서버리스 추론 워크플로우를 위한 데이터 및 모델 지역성 기반 스케줄링 기법"
+  date: "2026-10-07"
+  application_number: "10-2026-0192507"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["김민창","유헌창"]
+
+- title: "이기종 GPU 기반 대규모 언어 모델 추론을 위한 상태 인식형 종단간 지연시간 예측 및 요청 라우팅 방법"
+  date: "2026-10-06"
+  earlier_application_number: "10-2026-0190879"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["정민재","유헌창"]
+
+- title: "서비스 메시 환경에서 그룹 단위 트래픽 최적화 기법"
+  date: "2026-09-28"
+  earlier_application_number: "10-2026-0184218"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["박호근","유헌창"]
+
+- title: "쿠버네티스 기반 이기종 클러스터 환경에서 레플리카 간의 트래픽 최적화 기법 (HEART)"
+  date: "2026-09-14"
+  application_number: "10-2026-0174837"
+  earlier_application_number: "10-2025-0130481"
+  earlier_application_date: "2025-09-12"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["박호근","유헌창"]
+
+- title: "컨테이너 재시작 방지를 위한 스왑 메모리 기반 수직 자동 확장 장치 및 방법"
+  date: "2026-07-24"
+  application_number: "10-2026-0136632"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["강태신","유헌창"]
+
+- title: "컨테이너 환경에서 심층 신경망 모델의 인메모리 공유 방법"
+  date: "2026-07-07"
+  application_number: "10-2023-0179020"
+  application_date: "2023-12-11"
+  registration_number: "10-2989654"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["김명현","이재학","유헌창"]
+
+- title: "쿠버네티스 메모리 초과 사용 환경에서의 컨테이너 재시작 감소 장치 및 방법"
+  date: "2026-04-03"
+  application_number: "10-2023-0122674"
+  application_date: "2023-09-14"
+  registration_number: "10-2949781"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["강태신","박호근","유헌창"]
+
+- title: "동적 모바일 엣지 컴퓨팅 환경에서 신속한 적응을 위한 메타 강화학습 기반 오프로딩 최적화 방법"
+  date: "2025-12-17"
+  application_number: "10-2025-0202118"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["김명준","유헌창"]
+
+- title: "실시간 자동 혼합 정밀도를 활용한 분산 딥러닝 환경에서의 스트래글러 완화 방법 및 장치"
+  date: "2025-12-04"
+  application_number: "10-2025-0190210"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["정현승","유헌창"]
+
+- title: "예측 불가능한 급증 부하에 대응하기 위한 엣지-클라우드 기반 마이크로서비스 배포 최적화 방법"
+  date: "2025-12-01"
+  application_number: "10-2025-0186981"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["강민우","유헌창"]
+
+- title: "쿠버네티스 환경에서의 수평적 포드 자동 확장을 위한 응답 지연 및 자원의 공동 최적화 방법"
+  date: "2025-09-24"
+  application_number: "10-2025-0138442"
+  earlier_application_number: "10-2024-0128875"
+  earlier_application_date: "2024-09-24"
+  publication_number: "10-2026-0043603"
+  publication_date: "2026-03-31"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["김동균","유헌창"]
+
+- title: "대역폭 효율을 위한 자동 엣지 코드캐스트 장치 및 방법"
+  date: "2025-09-24"
+  application_number: "10-2025-0137804"
+  earlier_application_number: "10-2024-0128870"
+  earlier_application_date: "2024-09-24"
+  publication_number: "10-2026-0043597"
+  publication_date: "2026-03-31"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["임규정","유헌창"]
+
+- title: "멀티 레플리카 마이크로서비스 배포를 위한 트래픽 할당 최적화 장치 및 방법"
+  date: "2025-09-19"
+  application_number: "10-2025-0135229"
+  earlier_application_number: "10-2024-0128880"
+  earlier_application_date: "2024-09-24"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["박호근","강태신","유헌창"]
+
+- title: "쿠버네티스 기반 상태 저장 애플리케이션을 위한 탄력적인 컨테이너 수직 메모리 관리 장치 및 방법"
+  date: "2025-09-10"
+  application_number: "10-2025-0128889"
+  earlier_application_number: "10-2024-0125724"
+  earlier_application_date: "2024-09-13"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["강태신","유헌창"]
+
+- title: "분산 딥러닝 환경에서의 적응적 워커 분류 장치 및 방법"
+  date: "2024-03-22"
+  application_number: "10-2024-0039731"
+  earlier_application_number: "10-2023-0172602"
+  earlier_application_date: "2023-12-01"
+  publication_number: "10-2025-0083990"
+  publication_date: "2025-06-10"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["김형준","유헌창"]
+
+- title: "오픈 API 기반 어플리케이션의 서비스 품질 보장을 위한 API 게이트웨이 및 이의 동작 방법"
+  date: "2023-11-14"
+  application_number: "10-2023-0157138"
+  earlier_application_number: "10-2022-0151602"
+  earlier_application_date: "2022-11-14"
+  publication_number: "10-2024-0070445"
+  publication_date: "2024-05-21"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["송충건","유헌창"]
+
+- title: "가상화 환경에서 가상머신의 I/O 성능을 높이기 위한 스케줄링 방법"
+  date: "2022-09-13"
+  application_number: "10-2020-0157353"
+  application_date: "2020-11-23"
+  registration_number: "10-2443894"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["이재학","유헌창","정진원","장용현"]
+
+- title: "가상 머신 관리 장치 및 방법"
+  date: "2021-09-01"
+  application_number: "10-2019-0174258"
+  application_date: "2019-12-24"
+  earlier_application_number: "10-2019-0093519"
+  earlier_application_date: "2019-07-31"
+  registration_number: "10-2299040"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["이재학","유헌창","황승현","권민수"]
+
+- title: "단말 장치의 유휴 컴퓨팅 자원 활용 시스템 및 이를 이용한 유휴 컴퓨팅 자원 활용 방법"
+  date: "2020-06-09"
+  application_number: "10-2018-0135852"
+  application_date: "2018-11-07"
+  earlier_application_number: "10-2017-0147151"
+  earlier_application_date: "2017-11-07"
+  registration_number: "10-2122831"
+  applicant: "고려대학교 산학협력단"
+  inventors: ["송충건","박봉우","유헌창"]

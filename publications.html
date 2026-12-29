@@ -16,4 +16,16 @@ title_actions: publication-tabs
             {% include publication-mixed-group.html journals=site.data.publications-jd conferences=site.data.publications-cd %}
         </div>
     </div>
+
+    <div class="tab-pane fade" id="pubs-patents" role="tabpanel" aria-labelledby="pubs-patents-tab">
+        <div class="container publication-content">
+            {% include research-rights-list.html entries=site.data.patents kind="patent" %}
+        </div>
+    </div>
+
+    <div class="tab-pane fade" id="pubs-sw-copyright" role="tabpanel" aria-labelledby="pubs-sw-copyright-tab">
+        <div class="container publication-content">
+            {% include research-rights-list.html entries=site.data.software-copyrights kind="copyright" %}
+        </div>
+    </div>
 </div>
