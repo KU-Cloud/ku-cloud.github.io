@@ -9,7 +9,7 @@ title: People
 {% assign fullTimeStudents = graduateStudents | where_exp: "member", "member.partTime != true" %}
 {% assign partTimeStudents = graduateStudents | where_exp: "member", "member.partTime == true" %}
 
-{% include title-container.html title="Researcher" %}
+{% include title-container.html title="Postdoctoral Researcher" %}
 {% include student-member-group.html members=site.data.members.researcher %}
 
 {% include title-container.html title="Graduate Students" %}
