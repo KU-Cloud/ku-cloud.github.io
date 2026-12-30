@@ -5,16 +5,17 @@
 #               if resolved file is not exists, it will show default image.
 #               e.g.) assets/images/members/{name}.png
 
+researcher:
+  - name: Teh-Jen Sun
+    mail: tjsun@korea.ac.kr
+    course: Postdoc
+    research:
+      - "Distributed Deep Learning"
 phd:
   - name: Hyungjun Kim
     mail: ledzep0830@korea.ac.kr
     cover: "assets/images/members/Hyungjun Kim (Leader).webp"
     course: Ph.D. course
-    research:
-      - "Distributed Deep Learning"
-  - name: Teh-Jen Sun
-    mail: tjsun@korea.ac.kr
-    course: Postdoctoral Researcher
     research:
       - "Distributed Deep Learning"
   - name: Dongjeong Kim
@@ -258,16 +259,16 @@ alumniMaster:
     mail: austin9228@korea.ac.kr
     work:
       - "Hanwha Systems"
-  - name: Min Chang Kim
-    mail: naxcco@gmail.com
-    # course: MS course
-    # research:
-    #   - "Serverless Computing Scheduling"
-    work:
-      - "Center for Informatics & Creative Education (Researcher)"
   - name: Sejin Kim
     # mail: sejjj120@korea.ac.kr
     # course: MS course
     # partTime: true
     work:
       - "AWS Korea"
+  - name: Min Chang Kim
+    mail: naxcco@gmail.com
+    course: Researcher
+    # research:
+    #   - "Serverless Computing Scheduling"
+    work:
+      - "Center for Informatics & Creative Education (Researcher)"
