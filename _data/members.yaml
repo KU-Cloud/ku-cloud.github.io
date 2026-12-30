@@ -248,6 +248,8 @@ alumniMaster:
     mail: johnkim682@gmail.com
   - name: Hyunseung Jung
     mail: okhs0712@naver.com
+    work:
+      - "Funzin"
   - name: Minwoo Kang
     mail: pkang12@naver.com
     work:
