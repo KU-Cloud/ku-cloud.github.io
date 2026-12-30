@@ -3073,4 +3073,30 @@
       }
     ]
   },
+  {
+    "author": [
+      {
+        "given": "Yeonju",
+        "family": "Kim"
+      },
+      {
+        "given": "Taeshin",
+        "family": "Kang"
+      },
+      {
+        "given": "Heonchang",
+        "family": "Yu"
+      }
+    ],
+    "type": "paper-conference",
+    "id": "Kim2026inter-node",
+    "citation-key": "Kim2026inter-node",
+    "issued": {
+      "date-parts": [
+        [2026,12,02]
+      ]
+    },
+    "publisher": "The 3rd International Conference on Artificial Intelligence and Computing Systems (AICompS 2026)",
+    "title": "Inter-node Path Latency-Aware Microservice Scheduling in Edge Environments"
+  },
 ]
